@@ -21,11 +21,11 @@ describe Appboy::Endpoints::TrackUsers do
       purchases: [build(:purchase)]
     }}
 
-    subject(:track_users!) { api.track_users(payload) }
+    subject(:track_users!) { api.track_users(**payload) }
 
     it 'tracks attributes, events and purchases' do
       expect(track_users_service).to receive(:perform)
-        .with(:app_group_id, payload)
+        .with(:app_group_id, **payload)
 
       track_users!
     end

@@ -10,10 +10,7 @@ describe Appboy::REST::DeleteUsers do
 
   let(:app_group_id) { :app_group_id }
 
-  subject { described_class.new(app_group_id, {
-    external_ids: :external_ids,
-    appboy_ids: :appboy_ids
-  }) }
+  subject { described_class.new(app_group_id, **payload) }
 
   before { subject.http = http }
 

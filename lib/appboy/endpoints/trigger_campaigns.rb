@@ -2,7 +2,7 @@ module Appboy
   module Endpoints
     module TriggerCampaigns
       def trigger_campaigns(**payload)
-        trigger_campaigns_service.new(app_group_id, payload).perform
+        trigger_campaigns_service.new(app_group_id, **payload).perform
       end
 
       private
