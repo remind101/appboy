@@ -14,7 +14,7 @@ describe Appboy::REST::TriggerCampaigns do
 
   let(:app_group_id) { :app_group_id }
 
-  subject { described_class.new(app_group_id, **payload) }
+  subject { described_class.new(app_group_id, payload) }
 
   before { subject.http = http }
 

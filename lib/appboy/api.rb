@@ -18,7 +18,7 @@ module Appboy
     include Appboy::Endpoints::TriggerCampaigns
 
     def export_users(**payload)
-      Appboy::REST::ExportUsers.new.perform(app_group_id, **payload)
+      Appboy::REST::ExportUsers.new.perform(app_group_id, payload)
     end
 
     def list_segments

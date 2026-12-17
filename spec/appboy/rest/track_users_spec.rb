@@ -19,6 +19,6 @@ describe Appboy::REST::TrackUsers do
     expect(http).to receive(:post).with '/users/track',
         payload.merge({ app_group_id: :app_group_id })
 
-    subject.perform(app_group_id, **payload)
+    subject.perform(app_group_id, payload)
   end
 end
