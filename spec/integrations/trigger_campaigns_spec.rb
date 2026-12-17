@@ -6,9 +6,9 @@ describe 'trigger campaigns' do
   let(:recipients) { { external_id: 1 } }
 
   subject(:trigger_campaigns) do
-    api.trigger_campaigns({campaign_id: campaign_id,
+    api.trigger_campaigns(campaign_id: campaign_id,
       trigger_properties: trigger_properties,
-      recipients: recipients})
+      recipients: recipients)
   end
 
   context 'with success', vcr: true do
